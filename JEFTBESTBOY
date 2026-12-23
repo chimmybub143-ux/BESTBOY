@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEFTYMAZING ⚡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #020817;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 20%, #003b85 0%, transparent 40%),
+      radial-gradient(circle at 80% 80%, #001d55 0%, transparent 45%);
+    z-index: -2;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(2px 2px at 20% 30%, #5ccfff, transparent),
+      radial-gradient(2px 2px at 70% 20%, #ffffff, transparent),
+      radial-gradient(2px 2px at 40% 80%, #1a9fff, transparent),
+      radial-gradient(2px 2px at 90% 60%, #5ccfff, transparent);
+    background-size: 200px 200px;
+    opacity: .45;
+    z-index: -1;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px 10px;
+}
+
+.tag {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #52caff;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(35px, 8vw, 70px);
+    font-weight: 800;
+    margin-top: 15px;
+    color: white;
+    text-shadow: 0 0 10px #009dff,
+                 0 0 30px #007bff,
+                 0 0 60px #005eff;
+}
+
+.subtitle {
+    color: #77caff;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 12px;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.heart-area {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.heart {
+    font-size: 75px;
+    display: inline-block;
+    filter: drop-shadow(0 0 15px #008cff);
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.card {
+    border: 1px solid rgba(43, 166, 255, .5);
+    background: rgba(4, 27, 65, .75);
+    padding: 40px 30px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(0, 126, 255, .2);
+    backdrop-filter: blur(12px);
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #5bcaff;
+    font-size: 19px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.message {
+    font-size: 15px;
+    line-height: 2.1;
+    color: #d8eaff;
+    font-weight: 300;
+}
+
+.message strong {
+    color: #5bcaff;
+    font-weight: 600;
+}
+
+.divider {
+    width: 90px;
+    height: 2px;
+    margin: 25px auto;
+    background: #21aaff;
+    box-shadow: 0 0 15px #009dff;
+}
+
+.engineer {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #42bfff;
+    margin-top: 25px;
+    text-shadow: 0 0 15px #008cff;
+}
+
+.quote-box {
+    margin-top: 25px;
+    padding: 25px;
+    border: 1px solid rgba(47, 153, 255, .35);
+    border-radius: 16px;
+    background: rgba(0, 43, 100, .4);
+    text-align: center;
+}
+
+.quote-box p {
+    color: #c9e7ff;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+button {
+    margin-top: 25px;
+    background: linear-gradient(90deg, #006dff, #00bfff);
+    border: none;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 145, 255, .45);
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px #008cff;
+}
+
+#encouragement {
+    margin-top: 20px;
+    color: #75d2ff;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 50px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #5783b5;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.lightning {
+    color: #38bfff;
+    text-shadow: 0 0 15px #008cff;
+}
+
+@media(max-width: 500px) {
+    .card { padding: 30px 20px; }
+    .message { font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+    <p class="tag">A SPECIAL MESSAGE FOR SOMEONE AMAZING</p>
+    <h1 class="logo">JEFTYMAZING</h1>
+    <p class="subtitle">MADE WITH A LITTLE ELECTRICITY & LOTS OF HEART</p>
+</header>
+
+<main>
+
+    <div class="heart-area">
+        <div class="heart">💙</div>
+        <p class="lightning">⚡ A MAN OF GREAT POTENTIAL ⚡</p>
+    </div>
+
+    <section class="card">
+
+        <h2>TO THE FUTURE ENGINEER</h2>
+
+        <div class="divider"></div>
+
+        <div class="message">
+            Some people are amazing not because
+            they have everything figured out,
+            but because they keep showing up,
+            keep learning, and never stop dreaming.
+
+            <br><br>
+
+            You are a reminder that a good man
+            is defined not only by what he achieves,
+            but also by his character, his kindness,
+            and the courage to keep going.
+
+            <br><br>
+
+            There will be difficult days,
+            sleepless nights, challenging problems,
+            and moments when everything feels uncertain.
+
+            <br><br>
+
+            But remember, every great engineer
+            once started as someone with a dream
+            and the courage to pursue it.
+
+            <br><br>
+
+            So keep believing in yourself.
+            Keep working on your dreams.
+            Keep becoming the man you aspire to be.
+
+            <br><br>
+
+            <strong>Your efforts today are building
+            the future you once prayed for.</strong>
+        </div>
+
+        <div class="divider"></div>
+
+        <p class="engineer">
+            ⚡ PADAYON, FUTURE ENGINEER! ⚡
+        </p>
+
+    </section>
+
+    <section class="quote-box">
+        <p>
+            "You don't have to be the best today.
+            You just have to be better than yesterday.
+            One step, one lesson, one achievement at a time.
+            Your dreams are worth the hard work."
+        </p>
+    </section>
+
+    <section class="quote-box">
+        <p>
+            "When things get hard, remember why you started.
+            Dili tanan adlaw sayon, pero ayaw gyud undang.
+            Your future self will thank you for not giving up."
+        </p>
+    </section>
+
+    <section class="card" style="margin-top:25px;">
+
+        <div class="heart">♡</div>
+
+        <h2>A LITTLE REMINDER</h2>
+
+        <p class="message">
+            You are capable of more than you think.
+            You are doing better than you realize.
+            And no matter how long the journey takes,
+            never stop believing in your potential.
+            <br><br>
+            <strong>THE WORLD IS WAITING FOR WHAT YOU'LL BUILD.</strong>
+        </p>
+
+        <button onclick="newQuote()">
+            CLICK FOR A LITTLE MOTIVATION ⚡
+        </button>
+
+        <p id="encouragement">
+            A little reminder whenever you need one. 💙
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>JEFTYMAZING © 2026</p>
+    <p style="margin-top:10px;">BUILT WITH ADMIRATION 💙</p>
+    <p style="margin-top:10px;">⚡ DREAM BIG. BUILD BIGGER. ⚡</p>
+</footer>
+
+<script>
+const quotes = [
+    "Padayon lang. Your hard work will eventually turn into something beautiful. 💙",
+
+    "One day, you'll look back and realize that every struggle was preparing you for something greater. ⚡",
+
+    "Future Engineer, ayaw kawad-i ug pagtuo sa imong kaugalingon. Kaya nimo! 💙",
+
+    "Small progress is still progress. Keep going, even when nobody sees your effort.",
+
+    "You were not made to give up on your dreams. Keep building your future, one day at a time. ⚡",
+
+    "Someday, the title Engineer will be beside your name. Until then, keep working for it. 💙",
+
+    "Rest when you need to, but never forget the dreams you're working towards."
+];
+
+function newQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+    document.getElementById("encouragement").innerText = quotes[random];
+}
+</script>
+
+</body>
+</html>
